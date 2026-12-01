@@ -1,3 +1,4 @@
+// Deprecated: use github.com/rdkcentral/bascule instead.
 module github.com/xmidt-org/bascule
 
 go 1.27.1
